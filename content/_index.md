@@ -10,10 +10,6 @@ outputs:
   - json
 ---
 
-Hi, I’m Marcus! I’m currently a backend engineer on TikTok’s Data Sync team in Singapore. We manage the sync links that move data across TikTok. Before that, I worked on video metadata and the indexing services behind the list of videos you see on someone’s profile.
+I’m currently a backend engineer on TikTok’s Data Sync team in Singapore.
 
-In my spare time, I like building little apps to solve problems I run into. Sometimes a small annoyance is all the excuse I need to try out a new tool. Half the fun is figuring it out as I go.
-
-I also enjoy volunteering on tech-for-good projects. I like how far a little software can go. With [Project Sight Words](/projects/project-sight-words/), for example, we built a tool that teachers could use every time they planned a reading lesson.
-
-More recently, I volunteered with Equitech Collective on a RAG chatbot that answers TB treatment questions and connects people in Myanmar with care staff.
+In my spare time, I like building little apps to solve problems I run into. I also do some volunteer tech work, mostly in healthcare and education.

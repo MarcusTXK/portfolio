@@ -1,0 +1,30 @@
+body,
+.tag {
+  color: #3f4953;
+}
+
+#about .about-intro {
+  max-width: 70ch;
+  line-height: 1.6;
+}
+
+#about .about-resume {
+  display: inline-block;
+  font-weight: 600;
+  text-underline-offset: 0.15em;
+}
+
+#about .about-resume i {
+  font-size: 0.8em;
+}
+
+@media (max-width: 575.98px) {
+  #about {
+    padding-top: 2.5rem !important;
+  }
+
+  #about h1 {
+    font-size: clamp(3.25rem, 18vw, 5rem);
+    line-height: 1.05;
+  }
+}

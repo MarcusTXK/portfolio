@@ -1,0 +1,18 @@
+<section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
+  <div class="my-auto" id="experience-content">
+    <h2 class="mb-5">Experience</h2>
+    {{ range .Site.Data.experience }}
+      <article class="resume-item mb-5">
+        <header class="d-md-flex align-items-md-baseline justify-content-md-between mb-3">
+          <div class="mr-md-3">
+            <h3 class="mb-0">{{ .role | markdownify }}</h3>
+            <div class="subheading">{{ .company | markdownify }}</div>
+          </div>
+          <div class="text-primary text-md-right flex-shrink-0">{{ .range | markdownify }}</div>
+        </header>
+        <div class="resume-content">{{ .summary | markdownify }}</div>
+        {{ partial "techtags" .tags }}
+      </article>
+    {{ end }}
+  </div>
+</section>
