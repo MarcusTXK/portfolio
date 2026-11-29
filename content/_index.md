@@ -10,6 +10,10 @@ outputs:
   - json
 ---
 
+{{< intro-note "work.md" >}}
 I’m currently a backend engineer on TikTok’s Data Sync team in Singapore.
+{{< /intro-note >}}
 
+{{< intro-note "after-hours.md" >}}
 In my spare time, I like building little apps to solve problems I run into. I also do some volunteer tech work, mostly in healthcare and education.
+{{< /intro-note >}}
