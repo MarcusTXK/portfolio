@@ -1,5 +1,26 @@
 [
   {
+    "role": "Backend Engineer",
+    "company": "TikTok",
+    "summary": "- I’m on the Data Sync team, where I built and now own the global console engineers use to manage tens of thousands of replication links. It brings monitoring, operational controls and AI-assisted diagnostics into one place.\n- I built a [consistency checker for Redis and MySQL](/projects/cross-region-consistency/) to tell when records in different regions disagree and when an update just needs more time to arrive.\n- Before Data Sync, I worked on video metadata and owned the index behind TikTok profile pages. I led its migration from Redis to a distributed key-value store, saving over US$5M in annualised infrastructure costs.\n- I led a cross-team effort to speed up a storage management platform. Pages loaded about 4× faster and backend API latency fell by 64.5%.\n\n**Recognition** — Promoted in 2026 · Exceeding Target Award (2026) · Outstanding Employee Award (2024)",
+    "range": "Singapore | Jun 2024 – Present",
+    "tags": ["TypeScript", "Redis", "MySQL"]
+  },
+  {
+    "role": "Software Engineering Volunteer",
+    "company": "Equitech Collective",
+    "summary": "I returned to Equitech as a volunteer on a [tuberculosis project for communities in Myanmar](/projects/tb-education-and-referrals/). I built a Telegram bot that answers treatment questions in English and Burmese using the project’s reference material. I also built the referral workflow and the dashboard care staff could use to track follow-up.",
+    "range": "2026",
+    "tags": ["TypeScript", "NestJS", "MongoDB", "Telegram"]
+  },
+  {
+    "role": "Software Engineering Intern",
+    "company": "Equitech Collective",
+    "summary": "- I built the identity and enrolment backend for [ID4ED](https://www.equity.tech/work/id4ed), a programme that onboarded 1,200+ migrant students.\n- I also built an asynchronous system that collected health metrics from third-party APIs and sent feedback to healthcare workers through WhatsApp and Telegram.",
+    "range": "Jan – Feb 2024",
+    "tags": ["NodeJS", "MySQL", "MongoDB"]
+  },
+  {
     "role": "Backend Engineer Internship",
     "company": "Binance",
     "summary": "- Navigated and worked across large unfamiliar code bases as part of Accounts team to apply bug fixes and enhance documentation\n- Researched and created custom MyBatis query interceptors to add custom timeouts for any queries dynamically via Apollo config\n- Implemented new Account Bot command functionalities, streamlining account and IP whitelist management using Spring",
