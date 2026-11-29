@@ -8,6 +8,103 @@ body,
   line-height: 1.6;
 }
 
+.intro-note,
+.intro-note-body {
+  display: contents;
+}
+
+.intro-note-label {
+  display: none;
+}
+
+@media (width < 768px) {
+  #about .about-intro {
+    display: flow-root;
+  }
+
+  .intro-note {
+    --note-paper: #dfeaf4;
+    --note-tab: #bcd5ed;
+    --note-border: #66798a;
+    display: block;
+    position: relative;
+    margin: 0 17px 0 4px;
+    transform: rotate(-1.1deg);
+    color: #273c52;
+  }
+
+  .intro-note + .intro-note {
+    --note-paper: #f9e6cf;
+    --note-tab: #f4cdac;
+    --note-border: #9c7760;
+    margin: -5px 4px 8px 17px;
+    transform: rotate(1.2deg);
+    color: #49382d;
+  }
+
+  .intro-note-label {
+    display: table;
+    padding: 3px 14px 2px 10px;
+    border: 1px solid var(--note-border);
+    border-bottom: 0;
+    border-radius: 6px 9px 0 0;
+    background: var(--note-tab);
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  .intro-note-body {
+    display: block;
+    padding: 13px 14px 18px;
+    border: 1px solid var(--note-border);
+    border-radius: 0 5px 5px 5px;
+    background: var(--note-paper);
+    box-shadow: 2px 3px 0 rgb(70 80 90 / 22%);
+    line-height: 1.5;
+  }
+
+  .intro-note-body p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* The theme supplies the full desktop sidebar from 992px. */
+@media (768px <= width < 992px) {
+  body {
+    --sidebar-width: min(17rem, 27.5vw);
+    padding: 0 0 0 var(--sidebar-width);
+  }
+
+  #sideNav {
+    width: var(--sidebar-width);
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  #sideNav .navbar-brand {
+    margin: auto auto 0;
+    padding: 0.5rem;
+  }
+
+  #sideNav .img-profile {
+    max-height: min(10rem, 17vw);
+    border: 0.5rem solid rgba(255, 255, 255, 0.2);
+  }
+
+  #sideNav .navbar-collapse {
+    flex: 0 0 auto;
+    margin-bottom: auto;
+  }
+
+  .resume-section img {
+    max-width: 100%;
+  }
+
+  .resume-section p a {
+    overflow-wrap: anywhere;
+  }
+}
+
 #about .about-resume {
   display: inline-block;
   font-weight: 600;

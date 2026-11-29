@@ -1,0 +1,4 @@
+<div class="intro-note">
+  <span class="intro-note-label">{{ .Get 0 }}</span>
+  <div class="intro-note-body">{{ .Page.RenderString (dict "display" "block") .Inner }}</div>
+</div>
