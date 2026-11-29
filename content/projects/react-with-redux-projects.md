@@ -1,6 +1,6 @@
 {
 "title":"React With Redux Projects",
-"link":"https://github.com/MarcusTXK/React-Redux-Projects",
+"link":"https://github.com/MarcusTXK/Swappee",
 "date": "2020-03-01",
 "image":"/img/streamy.png",
 "description":"Created various React projects through the journey of learning React and Redux, such as: A streaming website allowing users to sign in via OAuth2.0 and view ongoing streams by other users or live stream their screen through a RTMP server.",
