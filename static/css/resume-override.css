@@ -17,7 +17,7 @@ body,
   display: none;
 }
 
-@media (width < 992px) {
+@media (width < 768px) {
   #about .about-intro {
     display: flow-root;
   }
@@ -65,6 +65,43 @@ body,
 
   .intro-note-body p:last-child {
     margin-bottom: 0;
+  }
+}
+
+/* The theme supplies the full desktop sidebar from 992px. */
+@media (768px <= width < 992px) {
+  body {
+    --sidebar-width: min(17rem, 27.5vw);
+    padding: 0 0 0 var(--sidebar-width);
+  }
+
+  #sideNav {
+    width: var(--sidebar-width);
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  #sideNav .navbar-brand {
+    margin: auto auto 0;
+    padding: 0.5rem;
+  }
+
+  #sideNav .img-profile {
+    max-height: min(10rem, 17vw);
+    border: 0.5rem solid rgba(255, 255, 255, 0.2);
+  }
+
+  #sideNav .navbar-collapse {
+    flex: 0 0 auto;
+    margin-bottom: auto;
+  }
+
+  .resume-section img {
+    max-width: 100%;
+  }
+
+  .resume-section p a {
+    overflow-wrap: anywhere;
   }
 }
 
