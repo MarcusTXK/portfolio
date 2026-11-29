@@ -1,5 +1,19 @@
 [
   {
+    "role": "Backend Engineer",
+    "company": "TikTok",
+    "summary": "- Built and now own TikTok’s global Data Sync console. Led its phased rollout, bringing monitoring, operational controls and AI-assisted diagnostics into one place for engineers managing tens of thousands of replication links.\n- Built a cross-region consistency checker for Redis and MySQL. Combined sampling of recent writes with full scans of historical records, rechecked mismatches to account for replication lag, and kept restricted data in its region.\n- Owned the video index behind TikTok profile pages. Led a phased migration from Redis to a distributed key-value store, validating records before each cutover and saving over US$5M in annualised infrastructure costs.\n- Reduced downstream write pressure by about 60% and prevented spikes of 65,000+ queries per second by deduplicating retries and filtering hot keys. During large data repairs, cut writes by up to 98.7% by caching results and skipping records that needed no update.\n- Led performance work across teams on a storage management platform. Redesigned how the platform issued requests, making pages load about 4× faster and cutting backend API latency by 64.5%.\n- More than halved weekly on-call alerts by fixing recurring failures and improving retry handling. Wrote diagnostic guides covering over 90% of alert scenarios.\n\n**Recognition** — Promoted in 2026 · Exceeding Target Award (2026) · Outstanding Employee Award (2024)\n\n**Team awards** — Long-termism Award for service reliability (2025) · Achievements Beyond Expectations for storage cost optimisation (2024)",
+    "range": "Singapore | Jun 2024 – Present",
+    "tags": ["TypeScript", "Redis"]
+  },
+  {
+    "role": "Software Engineering Intern",
+    "company": "Equitech Collective",
+    "summary": "- Developed the identity and enrolment backend for [ID4ED](https://www.equity.tech/work/id4ed), a programme that onboarded 1,200+ migrant students.\n- Built an asynchronous system to collect health metrics from third-party APIs and deliver feedback to healthcare workers through WhatsApp and Telegram.",
+    "range": "Jan – Feb 2024",
+    "tags": ["NodeJS"]
+  },
+  {
     "role": "Backend Engineer Internship",
     "company": "Binance",
     "summary": "- Navigated and worked across large unfamiliar code bases as part of Accounts team to apply bug fixes and enhance documentation\n- Researched and created custom MyBatis query interceptors to add custom timeouts for any queries dynamically via Apollo config\n- Implemented new Account Bot command functionalities, streamlining account and IP whitelist management using Spring",
