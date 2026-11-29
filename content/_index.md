@@ -10,7 +10,7 @@ outputs:
   - json
 ---
 
-Hi, I’m Marcus! I’m a backend engineer on TikTok’s Data Sync team in Singapore. We manage the sync links that move data across TikTok. Before that, I worked on video metadata and the indexing services behind the list of videos you see on someone’s profile.
+Hi, I’m Marcus! I’m currently a backend engineer on TikTok’s Data Sync team in Singapore. We manage the sync links that move data across TikTok. Before that, I worked on video metadata and the indexing services behind the list of videos you see on someone’s profile.
 
 In my spare time, I like building little apps to solve problems I run into. Sometimes a small annoyance is all the excuse I need to try out a new tool. Half the fun is figuring it out as I go.
 
