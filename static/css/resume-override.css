@@ -17,7 +17,7 @@ body,
   display: none;
 }
 
-@media (max-width: 767.98px) {
+@media (width < 992px) {
   #about .about-intro {
     display: flow-root;
   }
