@@ -16,4 +16,4 @@ In my spare time, I like building little apps to solve problems I run into. Some
 
 I also enjoy volunteering on tech-for-good projects. I like how far a little software can go. With [Project Sight Words](/projects/project-sight-words/), for example, we built a tool that teachers could use every time they planned a reading lesson.
 
-More recently, I volunteered with Equitech Collective on a tuberculosis project for communities in Myanmar. I built a Telegram bot that answers questions about TB treatment in English and Burmese. When someone needed more help, care staff could pick up the referral in a dashboard I built for them.
+More recently, I volunteered with Equitech Collective on a RAG chatbot that answers TB treatment questions and connects people in Myanmar with care staff.
